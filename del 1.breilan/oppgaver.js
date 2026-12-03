@@ -42,6 +42,8 @@ const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"
 // Sjekk: Konsollen viser <p id="info">. Står det null, er id-en skrevet feil.
 
 
+const InfoElement = document.getElementById("info")
+console.log(InfoElement)
 
 
 // ---------- Oppgave 2: Endre tekst ----------
@@ -67,8 +69,7 @@ const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"
 
 
 tittel.textContent = navn;
-const  infoElement= document.getElementById("info");
-infoElement.textContent = info;
+InfoElement.textContent = info;
 
 
 // ---------- Oppgave 3: Endre utseende ----------
@@ -82,6 +83,9 @@ infoElement.textContent = info;
 // a) Gi tittel en farge.
 // b) Gi infoElement en bakgrunnsfarge.
 
+
+tittel.style.color = "green";
+InfoElement.style.backgroundColor = "red";
 
 
 // ---------- Oppgave 4: Reagere på et klikk ----------
@@ -100,6 +104,9 @@ infoElement.textContent = info;
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
 
 
+//oppgave 4 er under oppgave 5
+
+
 // ---------- Oppgave 5: Klikk som endrer siden ----------
 // Her setter du sammen oppgave 3 og 4.
 //
@@ -111,6 +118,10 @@ infoElement.textContent = info;
 // Sjekk: Tittelen bytter farge når du klikker.
 
 
+const fargeKnapp = document.getElementById("fargeKnapp");
+fargeKnapp.addEventListener("click", function () {
+    tittel.style.color = "red";
+});
 
 
 // ---------- Oppgave 6: Telle klikk ----------
