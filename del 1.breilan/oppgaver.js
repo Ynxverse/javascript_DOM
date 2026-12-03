@@ -117,10 +117,13 @@ InfoElement.style.backgroundColor = "red";
 // Tips: Lag en liste med farger og en som teller når du går til neste farge. 
 // Sjekk: Tittelen bytter farge når du klikker.
 
-
+const farge_array = ["red", "green", "blue"];
+let farge_index = 0;
 const fargeKnapp = document.getElementById("fargeKnapp");
 fargeKnapp.addEventListener("click", function () {
-    tittel.style.color = "red";
+    farge_index ++;
+    farge_index %= farge_array.length;
+    tittel.style.color = farge_array[farge_index];
 });
 
 
