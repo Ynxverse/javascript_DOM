@@ -42,6 +42,8 @@ const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"
 // Sjekk: Konsollen viser <p id="info">. Står det null, er id-en skrevet feil.
 
 
+const InfoElement = document.getElementById("info")
+console.log(InfoElement)
 
 
 // ---------- Oppgave 2: Endre tekst ----------
