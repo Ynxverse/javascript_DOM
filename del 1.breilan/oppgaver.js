@@ -156,7 +156,6 @@ kommerKnapp.addEventListener("click", function () {
 });
 
 
-
 // ---------- Oppgave 7: Lese det brukeren skriver ----------
 // Byggekloss: felt.value
 // Gir teksten som står i et input-felt. Les den inne i klikk-funksjonen.
@@ -170,6 +169,13 @@ kommerKnapp.addEventListener("click", function () {
 // c) Vis «Velkommen til BreiLAN, Sara!» i hilsen, med navnet brukeren skrev.
 //    Hint: "Velkommen til BreiLAN, " + navnFelt.value + "!"
 
+
+const navnFelt = document.getElementById("navnFelt")
+const hilsKnapp = document.getElementById("hilsKnapp")
+const hilsen = document.getElementById("hilsen")
+hilsKnapp.addEventListener("click", function () {
+    console.log("Velkommen til BreiLAN,", navnFelt.value,"!");
+})
 
 
 // ---------- Oppgave 8: Sjekk det brukeren skriver ----------
