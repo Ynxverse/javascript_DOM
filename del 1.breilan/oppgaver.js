@@ -84,6 +84,9 @@ InfoElement.textContent = info;
 // b) Gi infoElement en bakgrunnsfarge.
 
 
+tittel.style.color = "green";
+InfoElement.style.backgroundColor = "red";
+
 
 // ---------- Oppgave 4: Reagere på et klikk ----------
 // Byggekloss: addEventListener("click", function () { ... })
