@@ -104,10 +104,7 @@ InfoElement.style.backgroundColor = "red";
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
 
 
-const fargeKnapp = document.getElementById("fargeKnapp");
-fargeKnapp.addEventListener("click", function () {
-  console.log("Du klikket på knappen!");
-});
+// jeg fjernet oppgave 4 å har den i oppgave 5.
 
 
 // ---------- Oppgave 5: Klikk som endrer siden ----------
@@ -121,6 +118,16 @@ fargeKnapp.addEventListener("click", function () {
 // Sjekk: Tittelen bytter farge når du klikker.
 
 
+// Thomas antal hjalp meg med denne.
+const farge_array = ["red", "green", "blue"];
+let farge_index = 0;
+const fargeKnapp = document.getElementById("fargeKnapp");
+fargeKnapp.addEventListener("click", function () {
+    console.log("Du klikket på knappen!");
+    farge_index ++;
+    farge_index %= farge_array.length;
+    tittel.style.color = farge_array[farge_index];
+});
 
 
 // ---------- Oppgave 6: Telle klikk ----------
