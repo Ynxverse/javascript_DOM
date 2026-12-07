@@ -69,8 +69,7 @@ console.log(InfoElement)
 
 
 tittel.textContent = navn;
-const  infoElement= document.getElementById("info");
-infoElement.textContent = info;
+InfoElement.textContent = info;
 
 
 // ---------- Oppgave 3: Endre utseende ----------
