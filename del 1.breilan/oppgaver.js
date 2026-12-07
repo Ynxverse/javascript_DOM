@@ -147,6 +147,15 @@ fargeKnapp.addEventListener("click", function () {
 // Sjekk: Tre klikk gir «3 har sagt at de kommer.»
 
 
+let antall = 0;
+const kommerKnapp = document.getElementById("kommerKnapp")
+const antallDeltakere = document.getElementById("antallDeltakere")
+kommerKnapp.addEventListener("click", function () {
+    antall = antall + 1;
+    antallDeltakere.innerText = antall;
+});
+
+
 
 // ---------- Oppgave 7: Lese det brukeren skriver ----------
 // Byggekloss: felt.value
