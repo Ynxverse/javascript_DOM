@@ -197,6 +197,7 @@ hilsKnapp.addEventListener("click", function () {
 // vise «Skriv navnet ditt først.»
 
 
+
 //oppgave gjort innen oppgave 7
 
 
@@ -217,6 +218,12 @@ hilsKnapp.addEventListener("click", function () {
 // c) Legg til «Rocket League» på samme måte.
 
 
+const spillListe = document.getElementById("spill");
+const li = document.createElement("li");
+li.textContent = "Minecraft";
+spillListe.appendChild(li);
+li.textContent = "Rocket League";
+spillListe.appendChild(li);
 
 
 // ---------- Oppgave 10: Lister med en løkke ----------
@@ -235,5 +242,4 @@ hilsKnapp.addEventListener("click", function () {
 // c) Vis «4 lag er påmeldt» i id="antallLag". Bruk lag.length.
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
-
 
