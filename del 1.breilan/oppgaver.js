@@ -174,7 +174,11 @@ const navnFelt = document.getElementById("navnFelt")
 const hilsKnapp = document.getElementById("hilsKnapp")
 const hilsen = document.getElementById("hilsen")
 hilsKnapp.addEventListener("click", function () {
-    console.log("Velkommen til BreiLAN,", navnFelt.value,"!");
+    if (navnFelt.value === "") {
+        console.log("Skriv navnet ditt først.");
+    } else {
+        console.log("Velkommen til BreiLAN,", navnFelt.value,"!");
+    }
 })
 
 
@@ -192,6 +196,8 @@ hilsKnapp.addEventListener("click", function () {
 // Endre klikk-funksjonen fra oppgave 7: er feltet tomt, skal hilsen
 // vise «Skriv navnet ditt først.»
 
+
+//oppgave gjort innen oppgave 7
 
 
 // ---------- Oppgave 9: Lage et nytt element ----------
