@@ -51,6 +51,11 @@ function oppdaterSkjerm() {
 // Sjekk: Tallet under bollen øker ved hvert klikk.
 
 
+bolleKnapp.addEventListener("click", function () {
+  boller = boller + 1;
+  oppdaterSkjerm();
+});
+
 
 // ---------- Oppgave 2: Kjøp en bakerlærling ----------
 // Eksempel:
@@ -69,6 +74,8 @@ function oppdaterSkjerm() {
 // b) Vis «Du har ikke nok boller.» i melding når spilleren har for få boller.
 //
 // Sjekk: Med 12 boller kan du kjøpe én baker og har 2 boller igjen.
+
+
 
 
 
