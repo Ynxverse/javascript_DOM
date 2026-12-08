@@ -82,7 +82,7 @@ kjopBakerKnapp.addEventListener("click", function () {
     bakere = bakere + 1;
     oppdaterSkjerm();
   } else {
-    console.log("Du har ikke nok boller")
+    melding.innerText = "Du har ikke nok boller.";
   }
 });
 
@@ -105,6 +105,11 @@ kjopBakerKnapp.addEventListener("click", function () {
 setInterval(function () {
   boller = boller + regnPerSekund();
   oppdaterSkjerm();
+  if (boller >= 100) {
+    melding.innerText = "Du har nok boller til å kjøpe 2 ovner";
+  } else if (boller >= 20) {
+    melding.innerText = "Du har nok boller til å kjøpe 2 bakere";
+  }
 }, 1000);
 
 
@@ -125,7 +130,7 @@ kjopOvnKnapp.addEventListener("click", function () {
     ovner = ovner + 1;
     oppdaterSkjerm();
   } else {
-    console.log("Du har ikke nok boller")
+    melding.innerText = "Du har ikke nok boller.";
   }
 });
 
@@ -137,6 +142,5 @@ kjopOvnKnapp.addEventListener("click", function () {
 //    Hint: if (boller >= 100) { ... } else if (boller >= 20) { ... }
 // b) Gjør spillet til ditt eget: bytt tittel, tekster og farger i
 //    index.html og style.css.
-
 
 

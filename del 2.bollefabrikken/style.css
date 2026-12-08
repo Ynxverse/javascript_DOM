@@ -1,6 +1,6 @@
 body {
   font-family: system-ui, sans-serif;
-  background: #1e1b2e;
+  background: #74080c;
   color: #f5f0e6;
   margin: 0;
   padding: 2rem;
@@ -47,7 +47,7 @@ main {
 
 #melding {
   min-height: 1.5rem;
-  color: #ffd166;
+  color: #78ab62;
 }
 
 .butikk button {
@@ -56,7 +56,7 @@ main {
   padding: 0.75rem;
   border: none;
   border-radius: 8px;
-  background: #3b355a;
+  background: #bc2c32;
   color: inherit;
   font-size: 1rem;
   text-align: left;
