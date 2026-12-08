@@ -175,9 +175,9 @@ const hilsKnapp = document.getElementById("hilsKnapp")
 const hilsen = document.getElementById("hilsen")
 hilsKnapp.addEventListener("click", function () {
     if (navnFelt.value === "") {
-        console.log("Skriv navnet ditt først.");
+        hilsen.innerText = "Skriv navnet ditt først.";
     } else {
-        console.log("Velkommen til BreiLAN,", navnFelt.value,"!");
+        hilsen.innerText = ("Velkommen til BreiLAN," + navnFelt.value + "!");
     }
 })
 
