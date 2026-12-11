@@ -174,6 +174,7 @@ const navnFelt = document.getElementById("navnFelt")
 const hilsKnapp = document.getElementById("hilsKnapp")
 const hilsen = document.getElementById("hilsen")
 hilsKnapp.addEventListener("click", function () {
+    console.log(navnFelt.value);
     if (navnFelt.value === "") {
         hilsen.innerText = "Skriv navnet ditt først.";
     } else {
